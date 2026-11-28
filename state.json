@@ -132,7 +132,8 @@
     "ne_imp_gnfs_cd__americas",
     "bx_klt_dinv_cd_wd__americas",
     "ag_lnd_frst_k2__americas",
-    "sp_pop_65up_to_zs__americas"
+    "sp_pop_65up_to_zs__americas",
+    "co2_per_capita__americas"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2108,6 +2109,12 @@
       "video_id": "tEjoEBdF-os",
       "kind": "short",
       "at": "2026-11-28T19:57:16+00:00"
+    },
+    {
+      "id": "co2_per_capita__americas",
+      "video_id": "4FDIf3o4tyg",
+      "kind": "short",
+      "at": "2026-11-28T22:47:19+00:00"
     }
   ],
   "published_duel": [
