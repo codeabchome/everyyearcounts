@@ -135,7 +135,8 @@
     "sp_pop_65up_to_zs__americas",
     "co2_per_capita__americas",
     "coal_co2__americas",
-    "oil_co2__americas"
+    "oil_co2__americas",
+    "cumulative_co2__americas"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2129,6 +2130,12 @@
       "video_id": "cizyS9bi8CA",
       "kind": "short",
       "at": "2026-11-29T20:25:32+00:00"
+    },
+    {
+      "id": "cumulative_co2__americas",
+      "video_id": "QgENSm4Gh1Y",
+      "kind": "short",
+      "at": "2026-11-29T23:08:08+00:00"
     }
   ],
   "published_duel": [
