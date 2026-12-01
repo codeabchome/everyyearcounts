@@ -138,7 +138,8 @@
     "oil_co2__americas",
     "cumulative_co2__americas",
     "rice__americas",
-    "wheat__americas"
+    "wheat__americas",
+    "banana__americas"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2150,6 +2151,12 @@
       "video_id": "WXwkp_Uk0Gw",
       "kind": "short",
       "at": "2026-12-01T01:50:18+00:00"
+    },
+    {
+      "id": "banana__americas",
+      "video_id": "cAmVqNgB8Ec",
+      "kind": "short",
+      "at": "2026-12-01T07:43:51+00:00"
     }
   ],
   "published_duel": [
