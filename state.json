@@ -142,7 +142,8 @@
     "banana__americas",
     "potato__americas",
     "tomato__americas",
-    "grape__americas"
+    "grape__americas",
+    "orange__americas"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2178,6 +2179,12 @@
       "video_id": "Z358UqSZXvI",
       "kind": "short",
       "at": "2026-12-02T14:33:18+00:00"
+    },
+    {
+      "id": "orange__americas",
+      "video_id": "_YemMqX0ys0",
+      "kind": "short",
+      "at": "2026-12-02T17:23:05+00:00"
     }
   ],
   "published_duel": [
