@@ -140,7 +140,8 @@
     "rice__americas",
     "wheat__americas",
     "banana__americas",
-    "potato__americas"
+    "potato__americas",
+    "tomato__americas"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2164,6 +2165,12 @@
       "video_id": "HFFFGc13thQ",
       "kind": "short",
       "at": "2026-12-01T10:43:32+00:00"
+    },
+    {
+      "id": "tomato__americas",
+      "video_id": "bOaM1j5dEeI",
+      "kind": "short",
+      "at": "2026-12-02T10:44:37+00:00"
     }
   ],
   "published_duel": [
