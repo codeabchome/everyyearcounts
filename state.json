@@ -144,7 +144,8 @@
     "tomato__americas",
     "grape__americas",
     "orange__americas",
-    "apple__americas"
+    "apple__americas",
+    "soybean__americas"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2192,6 +2193,12 @@
       "video_id": "B1t3FBYrJLI",
       "kind": "short",
       "at": "2026-12-03T15:01:23+00:00"
+    },
+    {
+      "id": "soybean__americas",
+      "video_id": "EBrMi_M0nYI",
+      "kind": "short",
+      "at": "2026-12-03T18:49:32+00:00"
     }
   ],
   "published_duel": [
