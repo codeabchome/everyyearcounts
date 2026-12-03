@@ -145,7 +145,8 @@
     "grape__americas",
     "orange__americas",
     "apple__americas",
-    "soybean__americas"
+    "soybean__americas",
+    "sp_dyn_tfrt_in__middle_east"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2199,6 +2200,12 @@
       "video_id": "EBrMi_M0nYI",
       "kind": "short",
       "at": "2026-12-03T18:49:32+00:00"
+    },
+    {
+      "id": "sp_dyn_tfrt_in__middle_east",
+      "video_id": "PdS6rpfL2Ag",
+      "kind": "short",
+      "at": "2026-12-03T21:29:26+00:00"
     }
   ],
   "published_duel": [
