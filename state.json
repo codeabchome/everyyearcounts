@@ -150,7 +150,8 @@
     "ne_imp_gnfs_cd__middle_east",
     "bx_klt_dinv_cd_wd__middle_east",
     "ag_lnd_frst_k2__middle_east",
-    "sp_pop_65up_to_zs__middle_east"
+    "sp_pop_65up_to_zs__middle_east",
+    "co2_per_capita__middle_east"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2234,6 +2235,12 @@
       "video_id": "DDnT-rfypzo",
       "kind": "short",
       "at": "2026-12-05T03:34:00+00:00"
+    },
+    {
+      "id": "co2_per_capita__middle_east",
+      "video_id": "xsCyQPtoWWc",
+      "kind": "short",
+      "at": "2026-12-05T20:22:00+00:00"
     }
   ],
   "published_duel": [
