@@ -152,7 +152,8 @@
     "ag_lnd_frst_k2__middle_east",
     "sp_pop_65up_to_zs__middle_east",
     "co2_per_capita__middle_east",
-    "coal_co2__middle_east"
+    "coal_co2__middle_east",
+    "oil_co2__middle_east"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2248,6 +2249,12 @@
       "video_id": "pVllEHCDIXI",
       "kind": "short",
       "at": "2026-12-05T23:11:44+00:00"
+    },
+    {
+      "id": "oil_co2__middle_east",
+      "video_id": "3aR74Dc8ZxQ",
+      "kind": "short",
+      "at": "2026-12-06T03:10:54+00:00"
     }
   ],
   "published_duel": [
