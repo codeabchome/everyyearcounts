@@ -154,7 +154,8 @@
     "co2_per_capita__middle_east",
     "coal_co2__middle_east",
     "oil_co2__middle_east",
-    "cumulative_co2__middle_east"
+    "cumulative_co2__middle_east",
+    "wheat__middle_east"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -183,7 +184,9 @@
     "ne_imp_gnfs_cd__africa",
     "bx_klt_dinv_cd_wd__africa"
   ],
-  "failed": {},
+  "failed": {
+    "rice__middle_east": 3
+  },
   "log": [
     {
       "id": "sp_pop_totl__world",
@@ -2262,6 +2265,12 @@
       "video_id": "Q5vJz2yB2yM",
       "kind": "short",
       "at": "2026-12-06T20:23:10+00:00"
+    },
+    {
+      "id": "wheat__middle_east",
+      "video_id": "afrfKU2LTSk",
+      "kind": "short",
+      "at": "2026-12-06T23:19:22+00:00"
     }
   ],
   "published_duel": [
