@@ -156,7 +156,8 @@
     "oil_co2__middle_east",
     "cumulative_co2__middle_east",
     "wheat__middle_east",
-    "banana__middle_east"
+    "banana__middle_east",
+    "potato__middle_east"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2278,6 +2279,12 @@
       "video_id": "ziuB8lBdSkY",
       "kind": "short",
       "at": "2026-12-07T03:17:43+00:00"
+    },
+    {
+      "id": "potato__middle_east",
+      "video_id": "AraFIyyNX2A",
+      "kind": "short",
+      "at": "2026-12-08T01:51:32+00:00"
     }
   ],
   "published_duel": [
