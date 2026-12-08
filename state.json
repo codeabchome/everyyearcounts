@@ -158,7 +158,8 @@
     "wheat__middle_east",
     "banana__middle_east",
     "potato__middle_east",
-    "tomato__middle_east"
+    "tomato__middle_east",
+    "grape__middle_east"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2292,6 +2293,12 @@
       "video_id": "bgl6PvA8IHs",
       "kind": "short",
       "at": "2026-12-08T05:41:55+00:00"
+    },
+    {
+      "id": "grape__middle_east",
+      "video_id": "qf2OekVb0Zs",
+      "kind": "short",
+      "at": "2026-12-08T07:34:27+00:00"
     }
   ],
   "published_duel": [
