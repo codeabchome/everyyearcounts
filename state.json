@@ -3,7 +3,8 @@
     "ms_mil_xpnd_cd__world",
     "ny_gdp_mktp_cd__world",
     "sp_pop_totl__world",
-    "ny_gdp_pcap_cd__world"
+    "ny_gdp_pcap_cd__world",
+    "fi_res_totl_cd__world"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2177,6 +2178,12 @@
       "video_id": "jSJBPIhoGZ8",
       "kind": "short",
       "at": "2026-12-10T10:20:25+00:00"
+    },
+    {
+      "id": "fi_res_totl_cd__world",
+      "video_id": "sgq8pdKb49Y",
+      "kind": "short",
+      "at": "2026-12-11T05:47:57+00:00"
     }
   ],
   "published_duel": [
