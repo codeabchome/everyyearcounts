@@ -6,7 +6,8 @@
     "ny_gdp_pcap_cd__world",
     "fi_res_totl_cd__world",
     "vc_ihr_psrc_p5__world",
-    "sp_dyn_le00_in__world"
+    "sp_dyn_le00_in__world",
+    "st_int_arvl__world"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2198,6 +2199,12 @@
       "video_id": "OUu7bysFlL8",
       "kind": "short",
       "at": "2026-12-11T11:32:41+00:00"
+    },
+    {
+      "id": "st_int_arvl__world",
+      "video_id": "BMzYIZKhyP0",
+      "kind": "short",
+      "at": "2026-12-12T05:46:09+00:00"
     }
   ],
   "published_duel": [
