@@ -10,7 +10,8 @@
     "st_int_arvl__world",
     "coffee__world",
     "cocoa__world",
-    "ms_mil_xpnd_cd__europe"
+    "ms_mil_xpnd_cd__europe",
+    "ny_gdp_mktp_cd__europe"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2226,6 +2227,12 @@
       "video_id": "bZjCsu-Dd3Q",
       "kind": "short",
       "at": "2026-12-13T04:19:17+00:00"
+    },
+    {
+      "id": "ny_gdp_mktp_cd__europe",
+      "video_id": "fY8k2ZCs77w",
+      "kind": "short",
+      "at": "2026-12-13T06:52:36+00:00"
     }
   ],
   "published_duel": [
