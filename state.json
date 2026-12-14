@@ -12,7 +12,8 @@
     "cocoa__world",
     "ms_mil_xpnd_cd__europe",
     "ny_gdp_mktp_cd__europe",
-    "sp_pop_totl__africa"
+    "sp_pop_totl__africa",
+    "ny_gdp_pcap_cd__europe"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2240,6 +2241,12 @@
       "video_id": "QLb79ePi-9s",
       "kind": "short",
       "at": "2026-12-13T09:35:10+00:00"
+    },
+    {
+      "id": "ny_gdp_pcap_cd__europe",
+      "video_id": "0fXQQSmSDIk",
+      "kind": "short",
+      "at": "2026-12-14T03:45:05+00:00"
     }
   ],
   "published_duel": [
