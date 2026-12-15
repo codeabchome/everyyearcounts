@@ -17,7 +17,8 @@
     "fi_res_totl_cd__asia",
     "vc_ihr_psrc_p5__americas",
     "sp_dyn_le00_in__europe",
-    "st_int_arvl__europe"
+    "st_int_arvl__europe",
+    "coffee__americas"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2275,6 +2276,12 @@
       "video_id": "Gk0HxrVQqRI",
       "kind": "short",
       "at": "2026-12-15T13:18:21+00:00"
+    },
+    {
+      "id": "coffee__americas",
+      "video_id": "2R-5SZItuWg",
+      "kind": "short",
+      "at": "2026-12-15T16:27:46+00:00"
     }
   ],
   "published_duel": [
