@@ -18,7 +18,8 @@
     "vc_ihr_psrc_p5__americas",
     "sp_dyn_le00_in__europe",
     "st_int_arvl__europe",
-    "coffee__americas"
+    "coffee__americas",
+    "cocoa__africa"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2282,6 +2283,12 @@
       "video_id": "2R-5SZItuWg",
       "kind": "short",
       "at": "2026-12-15T16:27:46+00:00"
+    },
+    {
+      "id": "cocoa__africa",
+      "video_id": "9eKuC53ywk8",
+      "kind": "short",
+      "at": "2026-12-16T05:53:29+00:00"
     }
   ],
   "published_duel": [
