@@ -20,7 +20,8 @@
     "st_int_arvl__europe",
     "coffee__americas",
     "cocoa__africa",
-    "ms_mil_xpnd_cd__asia"
+    "ms_mil_xpnd_cd__asia",
+    "ny_gdp_mktp_cd__asia"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2296,6 +2297,12 @@
       "video_id": "shJhT1eF4CU",
       "kind": "short",
       "at": "2026-12-16T08:02:10+00:00"
+    },
+    {
+      "id": "ny_gdp_mktp_cd__asia",
+      "video_id": "H-2SCzv0-D0",
+      "kind": "short",
+      "at": "2026-12-16T09:47:35+00:00"
     }
   ],
   "published_duel": [
