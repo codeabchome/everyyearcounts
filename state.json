@@ -24,7 +24,8 @@
     "ny_gdp_mktp_cd__asia",
     "sp_pop_totl__europe",
     "ny_gdp_pcap_cd__asia",
-    "sp_dyn_le00_in__africa"
+    "sp_dyn_le00_in__africa",
+    "ny_gdp_mktp_cd__africa"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2324,6 +2325,12 @@
       "video_id": "aTxuIUWulqw",
       "kind": "short",
       "at": "2026-12-17T02:14:23+00:00"
+    },
+    {
+      "id": "ny_gdp_mktp_cd__africa",
+      "video_id": "ADVuMBcOlq0",
+      "kind": "short",
+      "at": "2026-12-17T17:53:54+00:00"
     }
   ],
   "published_duel": [
