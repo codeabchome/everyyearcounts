@@ -27,7 +27,8 @@
     "sp_dyn_le00_in__africa",
     "ny_gdp_mktp_cd__africa",
     "it_net_user_zs__world",
-    "co2__world"
+    "co2__world",
+    "ne_exp_gnfs_cd__world"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -2345,6 +2346,12 @@
       "video_id": "MURi02hCflo",
       "kind": "short",
       "at": "2026-12-18T01:23:47+00:00"
+    },
+    {
+      "id": "ne_exp_gnfs_cd__world",
+      "video_id": "ca-MXgPateA",
+      "kind": "short",
+      "at": "2026-12-18T17:41:42+00:00"
     }
   ],
   "published_duel": [
