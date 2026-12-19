@@ -29,7 +29,8 @@
     "it_net_user_zs__world",
     "co2__world",
     "ne_exp_gnfs_cd__world",
-    "bx_trf_pwkr_cd_dt__world"
+    "bx_trf_pwkr_cd_dt__world",
+    "eg_fec_rnew_zs__world"
   ],
   "published_long": [
     "ny_gdp_mktp_cd__world",
@@ -58,7 +59,9 @@
     "ne_imp_gnfs_cd__africa",
     "bx_klt_dinv_cd_wd__africa"
   ],
-  "failed": {},
+  "failed": {
+    "eg_fec_rnew_zs__world": 1
+  },
   "log": [
     {
       "id": "sp_pop_totl__world",
@@ -2359,6 +2362,12 @@
       "video_id": "UexNON1iGVs",
       "kind": "short",
       "at": "2026-12-18T21:07:55+00:00"
+    },
+    {
+      "id": "eg_fec_rnew_zs__world",
+      "video_id": "nIs8S2Pw4SM",
+      "kind": "short",
+      "at": "2026-12-19T01:14:20+00:00"
     }
   ],
   "published_duel": [
